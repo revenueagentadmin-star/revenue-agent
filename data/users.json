@@ -1,0 +1,16 @@
+[
+  {
+    "id": "88bb42e9-a95a-41f4-b8f5-2748e7a4a064",
+    "email": "charliemurphy66@pm.me",
+    "name": "admin",
+    "passwordHash": "$2b$10$St508atV7BA2Avr3j7HNjuHI3LnvGz5xSZxnApAxrFlVkzeYpX/GC",
+    "createdAt": "2026-08-28T02:55:53.408Z"
+  },
+  {
+    "id": "a30959c9-7930-42ff-867d-02915001cbad",
+    "email": "revenueagentadmin@gmail.com",
+    "name": "Craig Peter Stallon-gibbs",
+    "passwordHash": "$2b$10$ZTl5Vh9F94D.Xv5BSD.NTOrjZnCsttme9QfxQa6gJoIiObcb/hIuW",
+    "createdAt": "2026-08-28T07:51:45.222Z"
+  }
+]

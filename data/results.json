@@ -1,0 +1,798 @@
+[
+  {
+    "id": "088a88ea-1c0d-4da9-849e-ee3b18c9ef24",
+    "userId": "a30959c9-7930-42ff-867d-02915001cbad",
+    "preferences": {
+      "skills": [
+        "coding"
+      ],
+      "interests": [
+        "passive",
+        "quick"
+      ],
+      "hours": "medium",
+      "budget": "low",
+      "experience": "beginner"
+    },
+    "results": [
+      {
+        "id": "freelance-dev",
+        "title": "Freelance Web Dev & No-Code",
+        "category": "Tech",
+        "tagline": "Build websites and automations for local businesses and startups.",
+        "description": "SMBs constantly need websites, landing pages, and automations. No-code tools (Webflow, Bubble, Zapier) mean you can deliver value fast without a CS degree.",
+        "skills": [
+          "coding",
+          "design",
+          "customer-service",
+          "sales"
+        ],
+        "hoursPerWeek": 15,
+        "startupCost": 50,
+        "difficulty": 2,
+        "incomeMin": 1500,
+        "incomeMax": 9000,
+        "timeToFirstDollar": "2–4 weeks",
+        "rampMonths": "2–3 months",
+        "steps": [
+          "Rebuild 2–3 local businesses' websites for free/cheap for portfolio.",
+          "Package services: site build, redesign, or automation.",
+          "Cold-DM 20 local businesses per week.",
+          "Use retainers (monthly maintenance) for stability.",
+          "Referral network after 5 happy clients."
+        ],
+        "detailedPlan": [
+          {
+            "title": "Portfolio building (pro bono starter)",
+            "substeps": [
+              "Pick 3 local businesses with outdated websites (restaurants, dentists, salons)",
+              "Offer to rebuild their site for free or $200 (explain it's for portfolio)",
+              "Build modern responsive sites using Webflow or Next.js",
+              "Ask for a testimonial and permission to show in portfolio"
+            ],
+            "tools": [
+              "Webflow / Framer",
+              "Next.js + Tailwind",
+              "Google Maps (find local businesses)",
+              "Canva (mockups)"
+            ],
+            "timeEstimate": "15–20 hours total"
+          },
+          {
+            "title": "Service packaging & pricing",
+            "substeps": [
+              "Define 3 packages: Basic ($1k), Business ($2.5k), Custom ($5k+)",
+              "Include clear deliverables: homepage, 3 inner pages, mobile, SEO basics",
+              "Add monthly maintenance retainer ($200–500/mo)",
+              "Create a 1-page pitch deck showing before/after examples"
+            ],
+            "tools": [
+              "Notion (service page)",
+              "Canva (pitch deck)",
+              "Stripe (invoicing)",
+              "HoneyBook (proposals)"
+            ],
+            "timeEstimate": "3–5 hours"
+          },
+          {
+            "title": "Outbound sales engine",
+            "substeps": [
+              "Compile list of 100 local businesses in a 10-mile radius",
+              "Send 20 DMs/day on Instagram/Facebook to business owners",
+              "Follow up via email with portfolio link and a specific improvement idea",
+              "Track responses in a simple CRM"
+            ],
+            "tools": [
+              "Apollo (lead finder)",
+              "Instagram / Facebook DMs",
+              "Hunter.io (email finder)",
+              "Google Sheets (CRM)"
+            ],
+            "timeEstimate": "5–7 hours/week"
+          },
+          {
+            "title": "Retainer onboarding & delivery",
+            "substeps": [
+              "Onboard retainer clients with a kickoff call and shared Notion board",
+              "Deliver monthly: 2 hours of changes, uptime monitoring, backups",
+              "Set up automatic monthly invoicing",
+              "Ask for referrals after 3 months of successful retainer"
+            ],
+            "tools": [
+              "Notion (client hub)",
+              "Calendly (calls)",
+              "Stripe (recurring billing)",
+              "Better Uptime (monitoring)"
+            ],
+            "timeEstimate": "4–6 hours/client/month"
+          },
+          {
+            "title": "Scaling with subcontractors",
+            "substeps": [
+              "Document your delivery process as a playbook",
+              "Hire a junior freelancer from Upwork to handle overflow",
+              "Raise prices 20% and refer lower-budget clients to your sub",
+              "Focus only on $5k+ custom builds and retainers"
+            ],
+            "tools": [
+              "Upwork (hiring)",
+              "Notion (playbook)",
+              "Slack (team comms)",
+              "Fillout.com (client forms)"
+            ],
+            "timeEstimate": "2–4 hours/week"
+          }
+        ],
+        "pros": [
+          "Fast first income, high hourly rates",
+          "Retainers create predictable cash flow",
+          "Huge addressable market (SMBs)"
+        ],
+        "cons": [
+          "Project-based income spikes and dips",
+          "Client management can be draining",
+          "Need to keep skills current"
+        ],
+        "sources": [
+          "Upwork/Freelancer dev rate indexes",
+          "Webflow marketplace demand",
+          "Local business web demand surveys"
+        ],
+        "viral": false,
+        "passivePotential": 2,
+        "score": 0.5775454545454545,
+        "match": 64,
+        "highlights": [
+          "Uses your Coding / Dev",
+          "Fits your budget (≈$50)",
+          "Matches your medium hours/week"
+        ],
+        "details": [
+          {
+            "label": "Skills fit",
+            "score": 0.37,
+            "max": 1
+          },
+          {
+            "label": "Interest match",
+            "score": 0.5,
+            "max": 1
+          },
+          {
+            "label": "Time commitment",
+            "score": 0.8636363636363636,
+            "max": 1
+          },
+          {
+            "label": "Startup cost",
+            "score": 1,
+            "max": 1
+          }
+        ]
+      },
+      {
+        "id": "digital-arbitrage",
+        "title": "Digital Products Reselling",
+        "category": "E-commerce",
+        "tagline": "Resell premium digital products and templates with high margins.",
+        "description": "Create or license digital products (templates, courses, presets) and sell them on Etsy, Gumroad, or your own store. Margins are near 100% and delivery is instant.",
+        "skills": [
+          "marketing",
+          "design",
+          "sales",
+          "organization"
+        ],
+        "hoursPerWeek": 10,
+        "startupCost": 100,
+        "difficulty": 2,
+        "incomeMin": 400,
+        "incomeMax": 6000,
+        "timeToFirstDollar": "2–4 weeks",
+        "rampMonths": "2–4 months",
+        "steps": [
+          "Find high-demand templates (Notion, resumes, planners, social kits).",
+          "Create or license 10–20 products.",
+          "List on Etsy + Gumroad with strong SEO.",
+          "Bundle products to raise average order value.",
+          "Collect emails to launch future products."
+        ],
+        "detailedPlan": [
+          {
+            "title": "Product research & trend analysis",
+            "substeps": [
+              "Search Etsy and Gumroad for digital bestsellers in your skill area",
+              "Find low-competition keywords with high search volume",
+              "Analyze top 10 products — note missing features or gaps",
+              "Pick 3 product types (e.g. Notion templates, resume bundles, social kits)"
+            ],
+            "tools": [
+              "Etsy search",
+              "Gumroad discover",
+              "eRank (keyword research)",
+              "Google Trends"
+            ],
+            "timeEstimate": "3–5 hours"
+          },
+          {
+            "title": "Product creation or licensing",
+            "substeps": [
+              "Create 10–20 products using Canva, Notion, or Figma templates",
+              "Or license ready-made products with PLR (private label rights)",
+              "Design consistent product covers and preview images",
+              "Write detailed product descriptions highlighting use cases"
+            ],
+            "tools": [
+              "Canva / Figma",
+              "Notion (templates)",
+              "Creative Market (PLR)",
+              "Placeit (mockups)"
+            ],
+            "timeEstimate": "15–25 hours"
+          },
+          {
+            "title": "Listing & SEO",
+            "substeps": [
+              "Create Etsy listings with SEO-optimized titles",
+              "Use all 13 Etsy tags and fill in attributes",
+              "List on Gumroad with a simple checkout page",
+              "Add PDF preview files showing product quality"
+            ],
+            "tools": [
+              "Etsy seller dashboard",
+              "Gumroad",
+              "eRank (tag optimization)",
+              "Google Docs (previews)"
+            ],
+            "timeEstimate": "8–10 hours initial"
+          },
+          {
+            "title": "Bundling & upselling",
+            "substeps": [
+              "Create 3 product bundles (e.g. 'Ultimate Productivity Pack')",
+              "Price bundles 20–30% less than individual items",
+              "Add upsell at checkout: 'Add the spreadsheet version for $5'",
+              "Email past buyers when you launch new products"
+            ],
+            "tools": [
+              "Gumroad (upsells)",
+              "Etsy (variations)",
+              "ConvertKit (email)",
+              "Canva (bundle graphics)"
+            ],
+            "timeEstimate": "2–3 hours"
+          },
+          {
+            "title": "Email list & product launch loop",
+            "substeps": [
+              "Offer a freebie in exchange for email signup",
+              "Send new product launch emails to list monthly",
+              "Run limited-time bundles (weekend sale, holiday special)",
+              "Collect reviews and use them in product descriptions"
+            ],
+            "tools": [
+              "ConvertKit / Beehiiv",
+              "Gumroad affiliates",
+              "Canva (email graphics)",
+              "Typeform (feedback)"
+            ],
+            "timeEstimate": "2–3 hours/week"
+          }
+        ],
+        "pros": [
+          "Near-100% margins",
+          "Instant, zero-cost delivery",
+          "Semi-passive after listings built"
+        ],
+        "cons": [
+          "Crowded template market",
+          "Pricing race to the bottom if undifferentiated",
+          "Platform fee + tax complexity"
+        ],
+        "sources": [
+          "Gumroad top-seller data",
+          "Etsy digital download trends",
+          "Notion template marketplace stats"
+        ],
+        "viral": false,
+        "passivePotential": 4,
+        "score": 0.5454545454545454,
+        "match": 60,
+        "highlights": [
+          "Fits your budget (≈$100)",
+          "Strong passive-income potential",
+          "Low barrier to start"
+        ],
+        "details": [
+          {
+            "label": "Skills fit",
+            "score": 0,
+            "max": 1
+          },
+          {
+            "label": "Interest match",
+            "score": 1,
+            "max": 1
+          },
+          {
+            "label": "Time commitment",
+            "score": 0.6363636363636364,
+            "max": 1
+          },
+          {
+            "label": "Startup cost",
+            "score": 1,
+            "max": 1
+          }
+        ]
+      },
+      {
+        "id": "stock-photography",
+        "title": "Stock Photos & Digital Assets",
+        "category": "Creative",
+        "tagline": "Sell photos, templates, and mockups that businesses buy over and over.",
+        "description": "Upload to Adobe Stock, Shutterstock, or Creative Market. Each asset can sell hundreds of times — a classic small-scale passive income for creators.",
+        "skills": [
+          "photography",
+          "design",
+          "organization"
+        ],
+        "hoursPerWeek": 8,
+        "startupCost": 300,
+        "difficulty": 2,
+        "incomeMin": 200,
+        "incomeMax": 2500,
+        "timeToFirstDollar": "2–4 weeks",
+        "rampMonths": "3–9 months",
+        "steps": [
+          "Study bestsellers: business, lifestyle, textures, templates.",
+          "Batch-produce 50–100 assets in one style.",
+          "Upload with strong keywords and categories.",
+          "Repeat monthly — a catalog compounds sales.",
+          "Cross-list on 2–3 platforms for reach."
+        ],
+        "detailedPlan": [
+          {
+            "title": "Market research & style analysis",
+            "substeps": [
+              "Browse top sellers on Adobe Stock, Shutterstock, Creative Market",
+              "Identify 3 high-demand content types (e.g. business lifestyle, textures, mockups)",
+              "Note composition, lighting, color palettes of bestsellers",
+              "Create a shot list or template design list of 50 assets"
+            ],
+            "tools": [
+              "Adobe Stock (explore)",
+              "Shutterstock (top sellers)",
+              "Creative Market (trending)",
+              "Pinterest (mood boards)"
+            ],
+            "timeEstimate": "3–4 hours"
+          },
+          {
+            "title": "Batch production shoot/design",
+            "substeps": [
+              "Photography: set up 1 lighting/scene and shoot 20+ variations",
+              "Digital assets: design 20–30 templates in a cohesive aesthetic",
+              "Edit all photos in Lightroom presets for consistency",
+              "Export at proper resolution with transparent backgrounds where needed"
+            ],
+            "tools": [
+              "DSLR or iPhone Pro",
+              "Lightroom / Photoshop",
+              "Canva Pro / Illustrator",
+              "DaVinci Resolve (color grading)"
+            ],
+            "timeEstimate": "15–20 hours"
+          },
+          {
+            "title": "Upload & keyword optimization",
+            "substeps": [
+              "Create accounts on Adobe Stock, Shutterstock, Creative Market",
+              "Upload 10 assets/day with strong titles and 50 keywords each",
+              "Use keyword research tools to find high-search, low-competition tags",
+              "Categorize assets properly (business, lifestyle, nature, tech)"
+            ],
+            "tools": [
+              "Adobe Stock contributor",
+              "Shutterstock contributor",
+              "Keyword Tool (free)",
+              "Google Spreadsheet (keyword tracker)"
+            ],
+            "timeEstimate": "5–8 hours initial upload"
+          },
+          {
+            "title": "Monthly consistency & catalog growth",
+            "substeps": [
+              "Repeat: produce 20–30 new assets every month",
+              "Upload in batches of 10 every 3 days (algorithm reward cadence)",
+              "Track which assets sell most — replicate those styles",
+              "Remove low-performance assets and re-upload with better keywords"
+            ],
+            "tools": [
+              "Contributor dashboards",
+              "Google Sheets (sales tracker)",
+              "Canva (batch production)",
+              "Lightroom presets"
+            ],
+            "timeEstimate": "4–6 hours/week"
+          },
+          {
+            "title": "Platform diversification",
+            "substeps": [
+              "Apply to Adobe Stock exclusive contributor program (higher royalties)",
+              "List premium templates on Creative Market + Etsy",
+              "Bundle assets into themed packs ($15–30 per pack)",
+              "Create a simple Shopify store for direct sales (90% margins)"
+            ],
+            "tools": [
+              "Creative Market seller",
+              "Etsy digital seller",
+              "Gumroad",
+              "Shopify"
+            ],
+            "timeEstimate": "3–5 hours"
+          }
+        ],
+        "pros": [
+          "Genuinely passive once uploaded",
+          "No customer interaction",
+          "Portfolio compounds over time"
+        ],
+        "cons": [
+          "Low per-sale income",
+          "Very competitive",
+          "Needs large catalog for real money"
+        ],
+        "sources": [
+          "Adobe Stock contributor payouts",
+          "Shutterstock royalty rates",
+          "Creative Market bestseller trends"
+        ],
+        "viral": false,
+        "passivePotential": 5,
+        "score": 0.49431818181818177,
+        "match": 54,
+        "highlights": [
+          "Strong passive-income potential",
+          "Low barrier to start"
+        ],
+        "details": [
+          {
+            "label": "Skills fit",
+            "score": 0,
+            "max": 1
+          },
+          {
+            "label": "Interest match",
+            "score": 1,
+            "max": 1
+          },
+          {
+            "label": "Time commitment",
+            "score": 0.5454545454545454,
+            "max": 1
+          },
+          {
+            "label": "Startup cost",
+            "score": 0.75,
+            "max": 1
+          }
+        ]
+      },
+      {
+        "id": "virtual-assistant",
+        "title": "Virtual Assistant / Ops",
+        "category": "Services",
+        "tagline": "Run the operations for busy founders and businesses from anywhere.",
+        "description": "Founders and agencies pay for reliable help with inbox, scheduling, CRM, and admin. Fastest way to real income — you can land a client this week.",
+        "skills": [
+          "organization",
+          "customer-service",
+          "sales",
+          "data"
+        ],
+        "hoursPerWeek": 20,
+        "startupCost": 0,
+        "difficulty": 1,
+        "incomeMin": 1000,
+        "incomeMax": 4000,
+        "timeToFirstDollar": "1–2 weeks",
+        "rampMonths": "1–2 months",
+        "steps": [
+          "Define a specialty (real estate VA, e-com VA, agency ops).",
+          "Build a 1-page service offer with a clear outcome.",
+          "Apply to 20+ VA roles on Upwork + niche Facebook groups.",
+          "Offer a paid trial week to reduce hiring risk.",
+          "Move good clients to a monthly retainer."
+        ],
+        "detailedPlan": [
+          {
+            "title": "Specialty & offer definition",
+            "substeps": [
+              "Pick a VA niche: real estate, e-com, agency ops, or executive support",
+              "Research common tasks clients outsource in that niche",
+              "Define your 5 core services in a 1-page service sheet",
+              "Set your starting rate ($20–40/hr based on niche)"
+            ],
+            "tools": [
+              "Google Docs (service sheet)",
+              "Upwork VA job listings (research)",
+              "Calendly (booking)",
+              "Notion (service catalog)"
+            ],
+            "timeEstimate": "2–3 hours"
+          },
+          {
+            "title": "Profile & portfolio setup",
+            "substeps": [
+              "Create an Upwork profile with niche-specific headline",
+              "Add a short video intro (30s — Loom or iPhone)",
+              "List 3 past organizational roles as relevant experience",
+              "Take a free VA course/certification to add to profile"
+            ],
+            "tools": [
+              "Upwork",
+              "Loom (video intro)",
+              "LinkedIn (optimization)",
+              "Alison / HubSpot Academy (cert)"
+            ],
+            "timeEstimate": "3–5 hours"
+          },
+          {
+            "title": "Active job hunting & proposals",
+            "substeps": [
+              "Search Upwork for your niche keyword daily",
+              "Apply to 5 jobs/day with personalized proposals",
+              "Join 3 Facebook groups for your niche (e.g. 'Real Estate VA Jobs')",
+              "Track applications in spreadsheet — response rate, interview, outcome"
+            ],
+            "tools": [
+              "Upwork",
+              "Facebook Groups",
+              "Google Sheets (tracker)",
+              "Grammarly (proposal polish)"
+            ],
+            "timeEstimate": "5–7 hours/week"
+          },
+          {
+            "title": "Trial week & onboarding",
+            "substeps": [
+              "Offer a paid trial week at $15–20/hr (reduces client risk)",
+              "During trial: over-deliver on 3 key tasks",
+              "At end of trial, present a monthly retainer proposal",
+              "Use a shared Notion board for task management and transparency"
+            ],
+            "tools": [
+              "Notion (client board)",
+              "Google Calendar (scheduling)",
+              "Slack (communication)",
+              "Time Doctor / Toggl (tracking)"
+            ],
+            "timeEstimate": "10–15 hours (trial week)"
+          },
+          {
+            "title": "Retainer scaling & systems",
+            "substeps": [
+              "Move trial clients to monthly retainer (20–40 hrs/month)",
+              "Create SOPs for every recurring task (email, scheduling, CRM)",
+              "Raise rates after 3 months with positive performance review",
+              "Network with other VAs for overflow referrals"
+            ],
+            "tools": [
+              "Notion (SOPs)",
+              "Loom (recorded instructions)",
+              "Stripe / PayPal (billing)",
+              "VA collective groups"
+            ],
+            "timeEstimate": "2–4 hours/week"
+          }
+        ],
+        "pros": [
+          "Fastest path to first income",
+          "Low barrier to entry",
+          "Learn insider skills from clients"
+        ],
+        "cons": [
+          "Pay caps out without specialization",
+          "Active hours = income (no leverage)",
+          "Can be reactive/chaotic"
+        ],
+        "sources": [
+          "Upwork VA rate benchmarks",
+          "Virtual assistant industry reports",
+          "Agency job boards demand data"
+        ],
+        "viral": false,
+        "passivePotential": 1,
+        "score": 0.43636363636363634,
+        "match": 48,
+        "highlights": [
+          "Fits your budget (≈$0)",
+          "Matches your medium hours/week",
+          "Low barrier to start"
+        ],
+        "details": [
+          {
+            "label": "Skills fit",
+            "score": 0,
+            "max": 1
+          },
+          {
+            "label": "Interest match",
+            "score": 0.5,
+            "max": 1
+          },
+          {
+            "label": "Time commitment",
+            "score": 0.9090909090909091,
+            "max": 1
+          },
+          {
+            "label": "Startup cost",
+            "score": 1,
+            "max": 1
+          }
+        ]
+      },
+      {
+        "id": "freelance-design",
+        "title": "Freelance Design & Branding",
+        "category": "Creative",
+        "tagline": "Sell logos, brand kits, and UI design to startups and SMBs.",
+        "description": "Branding and UI design remain among the highest-paid freelance skills. A strong Dribbble/Behance presence turns your portfolio into a lead magnet.",
+        "skills": [
+          "design",
+          "marketing",
+          "customer-service",
+          "sales"
+        ],
+        "hoursPerWeek": 14,
+        "startupCost": 40,
+        "difficulty": 2,
+        "incomeMin": 1500,
+        "incomeMax": 8000,
+        "timeToFirstDollar": "2–3 weeks",
+        "rampMonths": "2–4 months",
+        "steps": [
+          "Build 3 case-study style portfolio pieces.",
+          "Price by package (logo $500+, brand kit $2k+).",
+          "Post work on Dribbble, Behance, and X daily.",
+          "Network with devs and marketers who refer clients.",
+          "Offer brand retainer (ongoing design) for stability."
+        ],
+        "detailedPlan": [
+          {
+            "title": "Case study portfolio builds",
+            "substeps": [
+              "Find 3 fake or real brands and rebrand them pro-bono",
+              "Document each: before, process, after — write a case study narrative",
+              "Show the problem, your design process, and measurable results",
+              "Host on Behance, Dribbble, and a simple portfolio site"
+            ],
+            "tools": [
+              "Figma / Adobe XD",
+              "Behance / Dribbble",
+              "Framer / Portfolio site",
+              "Loom (process video)"
+            ],
+            "timeEstimate": "15–20 hours total"
+          },
+          {
+            "title": "Pricing & packaging",
+            "substeps": [
+              "Create 3 packages: Logo ($500), Brand Identity ($1,500), Full Kit ($3k)",
+              "Add optional extras: social templates ($200), brand guide ($300)",
+              "Create a clean proposal template with deliverables and timeline",
+              "Write a deposit/retainer contract (50% upfront)"
+            ],
+            "tools": [
+              "Canva / Notion (proposals)",
+              "Hello Bonsai (contracts)",
+              "Stripe (invoicing)",
+              "Google Docs (brief template)"
+            ],
+            "timeEstimate": "3–4 hours"
+          },
+          {
+            "title": "Social posting & visibility",
+            "substeps": [
+              "Post 1 design to Dribbble/Behance every 2 days",
+              "Share design process videos on TikTok/Reels (30–60s)",
+              "Write 1 Twitter/X thread per week about design insights",
+              "Engage with 10 designer hiring posts daily (X, LinkedIn)"
+            ],
+            "tools": [
+              "Dribbble / Behance",
+              "CapCut (video editing)",
+              "Typefully (thread scheduling)",
+              "Later (social calendar)"
+            ],
+            "timeEstimate": "3–5 hours/week"
+          },
+          {
+            "title": "Referral network building",
+            "substeps": [
+              "Connect with 20 web developers and marketing freelancers",
+              "Offer a 10% referral fee for client introductions",
+              "Attend 2 virtual design or SaaS networking events/month",
+              "Follow up monthly with referral partners via quick DM"
+            ],
+            "tools": [
+              "LinkedIn (connect)",
+              "Designer News",
+              "Discord (design communities)",
+              "Apollo (prospecting)"
+            ],
+            "timeEstimate": "2–3 hours/week"
+          },
+          {
+            "title": "Retainer & recurring income",
+            "substeps": [
+              "Offer monthly retainer: 10 hrs of design work for $1k–2k/mo",
+              "Include: social graphics, email banners, blog images, minor updates",
+              "Onboard with a brand style guide so everything is on-brand",
+              "Renegotiate retainer scope and rate every 6 months"
+            ],
+            "tools": [
+              "Figma (shared files)",
+              "Notion (client portal)",
+              "Calendly (monthly calls)",
+              "Stripe (recurring billing)"
+            ],
+            "timeEstimate": "2–3 hours/client/month"
+          }
+        ],
+        "pros": [
+          "High hourly rates",
+          "Creative, portfolio-building work",
+          "Repeat clients via referrals"
+        ],
+        "cons": [
+          "Client taste can be exhausting",
+          "Scope creep without clear contracts",
+          "Income tied to active projects"
+        ],
+        "sources": [
+          "Dribbble/Behance salary surveys",
+          "Freelance rate guides (design)",
+          "Upwork design category data"
+        ],
+        "viral": false,
+        "passivePotential": 2,
+        "score": 0.42272727272727273,
+        "match": 47,
+        "highlights": [
+          "Fits your budget (≈$40)",
+          "Matches your medium hours/week",
+          "Low barrier to start"
+        ],
+        "details": [
+          {
+            "label": "Skills fit",
+            "score": 0,
+            "max": 1
+          },
+          {
+            "label": "Interest match",
+            "score": 0.5,
+            "max": 1
+          },
+          {
+            "label": "Time commitment",
+            "score": 0.8181818181818181,
+            "max": 1
+          },
+          {
+            "label": "Startup cost",
+            "score": 1,
+            "max": 1
+          }
+        ]
+      }
+    ],
+    "title": "Revenue plan - 28/08/2026",
+    "createdAt": "2026-08-28T07:53:04.668Z",
+    "stepProgress": {
+      "0-0": false
+    }
+  }
+]
