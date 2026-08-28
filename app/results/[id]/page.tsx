@@ -20,7 +20,14 @@ export default async function ResultDetailPage({ params }: PageProps) {
     notFound();
   }
 
-  const prefs = savedResult.preferences as any;
+  const prefs = (savedResult.preferences || {}) as {
+    planId?: string;
+    hours?: string;
+    budget?: string;
+    experience?: string;
+    query?: string;
+    skills?: string[];
+  };
   const planKey = prefs.planId || "freelance-writing";
   const plan = DETAILED_PLANS[planKey] || DETAILED_PLANS["freelance-writing"];
 

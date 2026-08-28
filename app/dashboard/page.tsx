@@ -12,12 +12,10 @@ import {
   FileText,
   Sparkles,
   Loader2,
-  ExternalLink,
 } from "lucide-react";
 import Link from "next/link";
 import { useAuth } from "@/lib/auth/context";
 import { DETAILED_PLANS } from "@/lib/plans";
-import { formatCurrency } from "@/lib/engine";
 import ChatAssistant from "@/components/revenue-agent/chat";
 
 interface SavedResult {

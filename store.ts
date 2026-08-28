@@ -4,6 +4,8 @@ export interface SavedResult {
   createdAt: string;
   preferences: any;
   stepProgress?: Record<string, boolean>;
+  notes?: string;
+  userId?: string;
 }
 
 let savedResultsStore: SavedResult[] = [
@@ -18,7 +20,8 @@ let savedResultsStore: SavedResult[] = [
       budget: "medium",
       experience: "intermediate"
     },
-    stepProgress: {}
+    stepProgress: {},
+    notes: ""
   }
 ];
 
@@ -36,22 +39,25 @@ export function saveResult(result: Omit<SavedResult, "id" | "createdAt">): strin
     ...result,
     id,
     createdAt: new Date().toISOString(),
-    stepProgress: {}
+    stepProgress: result.stepProgress || {}
   };
   savedResultsStore.unshift(newResult);
   return id;
 }
 
-export function updateSavedResult(id: string, updates: Partial<SavedResult>) {
+export function updateSavedResult(id: string, updates: Partial<SavedResult>): boolean {
   const item = savedResultsStore.find((r) => r.id === id);
   if (item) {
     Object.assign(item, updates);
+    return true;
   }
-  return item;
+  return false;
 }
 
-export function deleteSavedResult(id: string) {
+export function deleteSavedResult(id: string): boolean {
+  const initialLen = savedResultsStore.length;
   savedResultsStore = savedResultsStore.filter((r) => r.id !== id);
+  return savedResultsStore.length < initialLen;
 }
 
 export function updateStepProgress(id: string, progress: Record<string, boolean>) {

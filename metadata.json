@@ -1,0 +1,6 @@
+{
+  "name": "Revenue Agent",
+  "description": "AI-powered research agent that matches your skills and goals to proven online revenue opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -5,7 +5,6 @@ import {
   LogIn,
   UserPlus,
   LogOut,
-  Bookmark,
   Sparkles,
   LayoutDashboard,
 } from "lucide-react";

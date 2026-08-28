@@ -2,10 +2,7 @@
 
 import { useState, useMemo } from "react";
 import {
-  TrendingUp,
   Timer,
-  Wallet,
-  BarChart3,
   Zap,
   RefreshCw,
   ChevronDown,

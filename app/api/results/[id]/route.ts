@@ -1,29 +1,33 @@
 import { NextResponse } from "next/server";
-import { getAuthUser } from "@/lib/jwt";
 import { getSavedResultById, updateSavedResult, deleteSavedResult } from "@/store";
 
 interface RouteParams {
   params: Promise<{ id: string }>;
 }
 
-export async function PATCH(req: Request, { params }: RouteParams) {
-  const auth = await getAuthUser();
-  if (!auth) {
-    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-  }
-
+export async function GET(req: Request, { params }: RouteParams) {
   const { id } = await params;
   const existing = getSavedResultById(id);
-  if (!existing || existing.userId !== auth.userId) {
+  if (!existing) {
+    return NextResponse.json({ error: "Not found" }, { status: 404 });
+  }
+  return NextResponse.json(existing);
+}
+
+export async function PATCH(req: Request, { params }: RouteParams) {
+  const { id } = await params;
+  const existing = getSavedResultById(id);
+  if (!existing) {
     return NextResponse.json({ error: "Not found" }, { status: 404 });
   }
 
   try {
     const body = await req.json();
-    const { stepProgress, notes } = body;
+    const { stepProgress, notes, title } = body;
     const success = updateSavedResult(id, {
       ...(stepProgress !== undefined && { stepProgress }),
       ...(notes !== undefined && { notes }),
+      ...(title !== undefined && { title }),
     });
 
     if (!success) {
@@ -37,14 +41,9 @@ export async function PATCH(req: Request, { params }: RouteParams) {
 }
 
 export async function DELETE(req: Request, { params }: RouteParams) {
-  const auth = await getAuthUser();
-  if (!auth) {
-    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-  }
-
   const { id } = await params;
   const existing = getSavedResultById(id);
-  if (!existing || existing.userId !== auth.userId) {
+  if (!existing) {
     return NextResponse.json({ error: "Not found" }, { status: 404 });
   }
 
@@ -55,4 +54,5 @@ export async function DELETE(req: Request, { params }: RouteParams) {
 
   return NextResponse.json({ success: true });
 }
+
 

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { v4 as uuidv4 } from "uuid";
 import { getAuthUser } from "@/lib/auth/jwt";
-import { saveResult, getUserResults } from "@/lib/auth/store";
+import { saveResult } from "@/lib/auth/store";
 
 export async function POST(req: NextRequest) {
   const auth = await getAuthUser();

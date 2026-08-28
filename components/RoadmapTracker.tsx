@@ -14,7 +14,6 @@ interface RoadmapTrackerProps {
 }
 
 export function RoadmapTracker({
-  planId,
   plan,
   initialProgress = {},
   savedResultId,

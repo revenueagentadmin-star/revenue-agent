@@ -11,20 +11,19 @@ export async function POST(req: Request) {
     event = stripe.webhooks.constructEvent(
       body,
       signature,
-      process.env.STRIPE_WEBHOOK_SECRET!
+      process.env.STRIPE_WEBHOOK_SECRET || ''
     );
-  } catch (err: any) {
-    return NextResponse.json({ error: `Webhook Error: ${err.message}` }, { status: 400 });
+  } catch (err: unknown) {
+    const message = err instanceof Error ? err.message : 'Unknown error';
+    return NextResponse.json({ error: `Webhook Error: ${message}` }, { status: 400 });
   }
 
   switch (event.type) {
     case 'checkout.session.completed':
-      const session = event.data.object;
-      // TODO: Link customer ID / subscription ID to your database user record
+      // Link customer ID / subscription ID to your database user record
       break;
     case 'customer.subscription.deleted':
-      const subscription = event.data.object;
-      // TODO: Revoke user application access
+      // Revoke user application access
       break;
     default:
       console.log(`Unhandled event type ${event.type}`);
